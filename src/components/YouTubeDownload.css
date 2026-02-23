@@ -1,0 +1,211 @@
+.yt-download {
+  min-height: calc(100vh - 48px);
+  background: #f0f4f8;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.yt-download-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+  padding: 40px;
+  max-width: 800px;
+  width: 100%;
+  height: fit-content;
+}
+
+.yt-download-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.6rem;
+  color: #1a1a2e;
+}
+
+.yt-subtitle {
+  color: #666;
+  margin: 0 0 28px;
+  line-height: 1.5;
+}
+
+.yt-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.yt-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.yt-input-narrow {
+  flex: 0 0 140px;
+  min-width: 100px;
+}
+
+.yt-input-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.yt-input-group input {
+  padding: 10px 14px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.yt-input-group input:focus {
+  border-color: #00356b;
+}
+
+.yt-download-btn {
+  padding: 10px 24px;
+  background: #00356b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+  height: 42px;
+  align-self: flex-end;
+}
+
+.yt-download-btn:hover:not(:disabled) { background: #002654; }
+.yt-download-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.yt-progress-container {
+  margin-bottom: 20px;
+}
+
+.yt-progress-bar-bg {
+  background: #e8eef5;
+  border-radius: 8px;
+  height: 12px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.yt-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #00356b, #0066cc);
+  border-radius: 8px;
+  transition: width 0.3s ease;
+}
+
+.yt-progress-pct {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #00356b;
+}
+
+.yt-progress-msg {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 4px 0 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.yt-error {
+  background: #fff0f0;
+  border: 1px solid #ffcdd2;
+  border-radius: 8px;
+  padding: 12px 16px;
+  color: #c62828;
+  margin-bottom: 20px;
+}
+
+.yt-results {
+  border-top: 1.5px solid #eee;
+  padding-top: 24px;
+}
+
+.yt-results-header { margin-bottom: 16px; }
+.yt-results-header h3 { margin: 0 0 4px; color: #1a1a2e; }
+.yt-results-header p { margin: 0; color: #555; }
+
+.yt-results-actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.yt-save-btn {
+  padding: 8px 20px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.yt-save-btn:hover { background: #1b5e20; }
+
+.yt-video-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.yt-video-item {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  transition: background 0.15s;
+}
+
+.yt-video-item:hover { background: #f8f9fa; }
+
+.yt-video-thumb {
+  width: 120px;
+  height: 68px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+  background: #ddd;
+}
+
+.yt-video-info { flex: 1; min-width: 0; }
+
+.yt-video-title {
+  display: block;
+  font-weight: 600;
+  color: #1a1a2e;
+  text-decoration: none;
+  margin-bottom: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.yt-video-title:hover { color: #00356b; text-decoration: underline; }
+
+.yt-video-meta {
+  display: flex;
+  gap: 14px;
+  font-size: 0.82rem;
+  color: #777;
+  flex-wrap: wrap;
+}

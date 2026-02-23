@@ -1,0 +1,39 @@
+.stats-table-wrapper {
+  background: white;
+  border: 1.5px solid #dde3ea;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-top: 8px;
+  display: inline-block;
+  min-width: 220px;
+}
+
+.stats-title {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  color: #1a1a2e;
+}
+
+.stats-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.stats-table tr:not(:last-child) td {
+  border-bottom: 1px solid #f0f4f8;
+}
+
+.stats-label {
+  padding: 6px 12px 6px 0;
+  font-size: 0.85rem;
+  color: #555;
+  font-weight: 500;
+}
+
+.stats-value {
+  padding: 6px 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #00356b;
+  text-align: right;
+}

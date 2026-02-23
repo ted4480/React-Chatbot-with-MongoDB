@@ -1,0 +1,56 @@
+.metric-chart-wrapper {
+  background: white;
+  border: 1.5px solid #dde3ea;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 8px;
+  max-width: 600px;
+}
+
+.metric-chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.metric-chart-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1a1a2e;
+}
+
+.metric-chart-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.chart-btn {
+  padding: 4px 10px;
+  background: #f0f4f8;
+  border: 1px solid #dde3ea;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.chart-btn:hover { background: #dde3ea; }
+
+.chart-lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.chart-lightbox-inner {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  width: 90vw;
+  max-width: 900px;
+}
